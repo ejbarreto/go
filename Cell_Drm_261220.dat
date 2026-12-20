@@ -1,0 +1,267 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="rtp1.pt" tvg-name="|PT|  RTP 1 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/RTP1.png",|PT|  RTP 1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156940.ts
+#EXTINF:-1 tvg-id="rtp2.pt" tvg-name="|PT|  RTP 2 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/RTP2.png",|PT|  RTP 2 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156941.ts
+#EXTINF:-1 tvg-id="rtp3.pt" tvg-name="|PT|  RTP 3 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/RTP3.png",|PT|  RTP 3 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156942.ts
+#EXTINF:-1 tvg-id="tvi.pt" tvg-name="|PT|  TVI ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/tvi24pitcon.png",|PT|  TVI ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156968.ts
+#EXTINF:-1 tvg-id="tvi24.pt" tvg-name="|PT|  TVI 24 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVI24.png",|PT|  TVI 24 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156967.ts
+#EXTINF:-1 tvg-id="tvificcao.pt" tvg-name="|PT|  TVI FICCAO ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVI.png",|PT|  TVI FICCAO ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156969.ts
+#EXTINF:-1 tvg-id="tvireality.pt" tvg-name="|PT|  TVI REALITY ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVI.png",|PT|  TVI REALITY ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156970.ts
+#EXTINF:-1 tvg-id="recordtvhd.pt" tvg-name="|PT|  TV RECORD ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/RECORDHD.png",|PT|  TV RECORD ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156971.ts
+#EXTINF:-1 tvg-id="sic.pt" tvg-name="|PT|  SIC ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SIC.png",|PT|  SIC ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156945.ts
+#EXTINF:-1 tvg-id="siccaras.pt" tvg-name="|PT|  SIC CARAS ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SICCARAS.png",|PT|  SIC CARAS ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156944.ts
+#EXTINF:-1 tvg-id="sick.pt" tvg-name="|PT|  SIC KIDS ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SICK.png",|PT|  SIC KIDS ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156946.ts
+#EXTINF:-1 tvg-id="sicmulher.pt" tvg-name="|PT|  SIC MULHER ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SICMULHER.png",|PT|  SIC MULHER ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156947.ts
+#EXTINF:-1 tvg-id="sicnoticias.pt" tvg-name="|PT|  SIC NOTICIAS ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SICNOTICIAS.png",|PT|  SIC NOTICIAS ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156948.ts
+#EXTINF:-1 tvg-id="sicradical.pt" tvg-name="|PT|  SIC RADICAL ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SICRADICAL.png",|PT|  SIC RADICAL ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156949.ts
+#EXTINF:-1 tvg-id="axn.pt" tvg-name="|PT|  AXN ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/AXNHD.png",|PT|  AXN ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156907.ts
+#EXTINF:-1 tvg-id="axn.pt" tvg-name="|PT|  AXN MOVIES ᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/AXNHD.png",|PT|  AXN MOVIES ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156906.ts
+#EXTINF:-1 tvg-id="axnwhite.pt" tvg-name="|PT|  AXN WHITE ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/AXNWHITE.png",|PT|  AXN WHITE ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156908.ts
+#EXTINF:-1 tvg-id="blaze.pt" tvg-name="|PT|  BLAZE ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/BLAZE.png",|PT|  BLAZE ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156909.ts
+#EXTINF:-1 tvg-id="canal11.pt" tvg-name="|PT|  CANAL 11 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/0tv_logo/5016.png",|PT|  CANAL 11 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156911.ts
+#EXTINF:-1 tvg-id="cmtv.pt" tvg-name="|PT|  CMTV ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/CMTV.png",|PT|  CMTV ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156913.ts
+#EXTINF:-1 tvg-id="fueltv.pt" tvg-name="|PT|  FUEL TV ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FUELTV.png",|PT|  FUEL TV ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156929.ts
+#EXTINF:-1 tvg-id="syfy.pt" tvg-name="|PT|  SYFY ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SYFYHD.png",|PT|  SYFY ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156958.ts
+#EXTINF:-1 tvg-id="globo.pt" tvg-name="|PT|  TV GLOBO ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/GLOBO.png",|PT|  TV GLOBO ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156966.ts
+#EXTINF:-1 tvg-id="sporttvplus.pt" tvg-name="|PT|  SPORT TV+ ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT|  SPORT TV+ ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156951.ts
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="|PT|  SPORT TV 1 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT|  SPORT TV 1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156952.ts
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="|PT|  SPORT TV 2 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT|  SPORT TV 2 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156953.ts
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="|PT|  SPORT TV 2 ᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT|  SPORT TV 2 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156954.ts
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="|PT|  SPORT TV 3 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV3.png",|PT|  SPORT TV 3 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156955.ts
+#EXTINF:-1 tvg-id="156956" tvg-name="|PT|  SPORT TV 4 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT|  SPORT TV 4 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156956.ts
+#EXTINF:-1 tvg-id="156957" tvg-name="|PT|  SPORT TV 5 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV5.png",|PT|  SPORT TV 5 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156957.ts
+#EXTINF:-1 tvg-id="1870618" tvg-name="PT: SPORT TV5 FHD" group-title="|PT| ✪ ESPORTES" tvg-logo="https://i.imgur.com/L8oHDqJ.png",PT: SPORT TV5 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1870618.ts
+#EXTINF:-1 tvg-id="1870619" tvg-name="PT: SPORT TV5 HD" group-title="|PT| ✪ ESPORTES" tvg-logo="https://i.imgur.com/L8oHDqJ.png",PT: SPORT TV5 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1870619.ts
+#EXTINF:-1 tvg-id="1870621" tvg-name="PT: Sport TV 6 FHD" group-title="|PT| ✪ ESPORTES" tvg-logo="https://i.imgur.com/jjlRoMM.png",PT: Sport TV 6 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1870621.ts
+#EXTINF:-1 tvg-id="1870622" tvg-name="PT: Sport TV 6 HD" group-title="|PT| ✪ ESPORTES" tvg-logo="https://i.imgur.com/jjlRoMM.png",PT: Sport TV 6 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1870622.ts
+#EXTINF:-1 tvg-id="1870624" tvg-name="PT: Sport TV 7 FHD" group-title="|PT| ✪ ESPORTES" tvg-logo="https://i.imgur.com/fSnSodm.png",PT: Sport TV 7 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1870624.ts
+#EXTINF:-1 tvg-id="1870625" tvg-name="PT: Sport TV 7 HD" group-title="|PT| ✪ ESPORTES" tvg-logo="https://i.imgur.com/fSnSodm.png",PT: Sport TV 7 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1870625.ts
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="|PT| ELEVEN SPORTS 1 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORT.png",|PT| ELEVEN SPORTS 1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156915.ts
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="|PT|  ELEVEN SPORTS 2 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORT.png",|PT|  ELEVEN SPORTS 2 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156916.ts
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="|PT|  ELEVEN SPORTS 3 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORT.png",|PT|  ELEVEN SPORTS 3 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156917.ts
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="|PT|  ELEVEN SPORTS 4 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORT.png",|PT|  ELEVEN SPORTS 4 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156918.ts
+#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="|PT|  ELEVEN SPORTS 5 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORT.png",|PT|  ELEVEN SPORTS 5 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156919.ts
+#EXTINF:-1 tvg-id="elevensports6.pt" tvg-name="|PT|  ELEVEN SPORTS 6 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORT.png",|PT|  ELEVEN SPORTS 6 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156920.ts
+#EXTINF:-1 tvg-id="eurosport1.pt" tvg-name="|PT|  EUROSPORT 1 ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/EUROSPORT1.png",|PT|  EUROSPORT 1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156921.ts
+#EXTINF:-1 tvg-id="sporttvnba.pt" tvg-name="|PT|  NBA ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/0tv_logo/3515.png",|PT|  NBA ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156936.ts
+#EXTINF:-1 tvg-id="156922" tvg-name="|PT|  FIGHT NETWORK ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/FIGHTNETWORK.png",|PT|  FIGHT NETWORK ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156922.ts
+#EXTINF:-1 tvg-id="sportingtv.pt" tvg-name="|PT|   PORTO CANAL  ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/PORTOCANAL.png",|PT|   PORTO CANAL  ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156939.ts
+#EXTINF:-1 tvg-id="foodnetwork.pt" tvg-name="|PT|  FOOD NETWORK ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FOODNETWORK.png",|PT|  FOOD NETWORK ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156923.ts
+#EXTINF:-1 tvg-id="fox.pt" tvg-name="|PT|  FOX ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FOXHD.png",|PT|  FOX ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156926.ts
+#EXTINF:-1 tvg-id="foxcomedy.pt" tvg-name="|PT|  FOX COMEDY ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FOXCOMEDY.png",|PT|  FOX COMEDY ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156924.ts
+#EXTINF:-1 tvg-id="foxcrime.pt" tvg-name="|PT|  FOX CRIME ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FOXCRIME.png",|PT|  FOX CRIME ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156925.ts
+#EXTINF:-1 tvg-id="foxlife.pt" tvg-name="|PT|  FOX LIFE ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FOXHD.png",|PT|  FOX LIFE ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156927.ts
+#EXTINF:-1 tvg-id="foxmovies.pt" tvg-name="|PT|  FOX MOVIES ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FOXMOVIES.png",|PT|  FOX MOVIES ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156928.ts
+#EXTINF:-1 tvg-id="canalhollywood.pt" tvg-name="|PT|  HOLLYWOOD ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/HOLLYWOOD.png",|PT|  HOLLYWOOD ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156930.ts
+#EXTINF:-1 tvg-id="abolatv.pt" tvg-name="|PT|  A BOLA TV ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/0tv_logo/2157.png",|PT|  A BOLA TV ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156904.ts
+#EXTINF:-1 tvg-id="amchd.pt" tvg-name="|PT|  AMC ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/AMC.png",|PT|  AMC ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156905.ts
+#EXTINF:-1 tvg-id="cinemundo.pt" tvg-name="|PT|  CINEMUNDO ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/CINEMUNDO.png",|PT|  CINEMUNDO ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156912.ts
+#EXTINF:-1 tvg-id="sportingtv.pt" tvg-name="|PT|  SPORTING TV ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT|  SPORTING TV ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156950.ts
+#EXTINF:-1 tvg-id="tvcineaction.pt" tvg-name="|PT|  TVCINE ACTION ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVCINE1.png",|PT|  TVCINE ACTION ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156961.ts
+#EXTINF:-1 tvg-id="tvcineedition.pt" tvg-name="|PT|  TVCINE EDITION ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVCINE1.png",|PT|  TVCINE EDITION ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156962.ts
+#EXTINF:-1 tvg-id="tvcineemotion.pt" tvg-name="|PT|  TVCINE EMOTION" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVCINE1.png",|PT|  TVCINE EMOTION
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156963.ts
+#EXTINF:-1 tvg-id="tvcineemotion.pt" tvg-name="|PT|  TVCINE EMOTION ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVCINE1.png",|PT|  TVCINE EMOTION ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156964.ts
+#EXTINF:-1 tvg-id="tvcinetop.pt" tvg-name="|PT|  TVCINE TOP ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TVCINE1.png",|PT|  TVCINE TOP ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156965.ts
+#EXTINF:-1 tvg-id="156931" tvg-name="|PT|  ICONCERTS ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://mytvservices.us:8080/images/PNloraZl_34fTzt064WXymiJmRS7_DVEujMQRdVFbU9FSZS7lhNH4CteTm5b4vMP.png",|PT|  ICONCERTS ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156931.ts
+#EXTINF:-1 tvg-id="odisseia.pt" tvg-name="|PT|  ODISSEIA ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ODISSEIA.png",|PT|  ODISSEIA ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156938.ts
+#EXTINF:-1 tvg-id="mtv.pt" tvg-name="|PT|  MTV PORTUGAL  ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/MTVPORTUGAL.png",|PT|  MTV PORTUGAL  ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156933.ts
+#EXTINF:-1 tvg-id="traceurban.pt" tvg-name="|PT|  TRACE & URBAN ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TRACEURBAN.png",|PT|  TRACE & URBAN ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156959.ts
+#EXTINF:-1 tvg-id="156960" tvg-name="|PT|  TRACE TOCA" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/traceurban.png",|PT|  TRACE TOCA
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156960.ts
+#EXTINF:-1 tvg-id="156972" tvg-name="|PT|  ZAP VIVA ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/ZAPVIVA.png",|PT|  ZAP VIVA ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156972.ts
+#EXTINF:-1 tvg-id="24kitchen.pt" tvg-name="|PT|  24 KITCHEN ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/24KITCHENHD.png",|PT|  24 KITCHEN ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156903.ts
+#EXTINF:-1 tvg-id="discoverychannel.pt" tvg-name="|PT|  DISCOVERY CHANNEL ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/DISCOVERYHD.png",|PT|  DISCOVERY CHANNEL ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156914.ts
+#EXTINF:-1 tvg-id="investigationdiscovery.pt" tvg-name="|PT|  ID INVESTIGATION DISCOVERY ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/PORTUGAL/IDINVESTIGATIONDISCOVERY.png",|PT|  ID INVESTIGATION DISCOVERY ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156932.ts
+#EXTINF:-1 tvg-id="nationalgeographic.pt" tvg-name="|PT|  NAT GEO ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/0tv_logo/5079.png",|PT|  NAT GEO ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156934.ts
+#EXTINF:-1 tvg-id="nationalgeographicwild.pt" tvg-name="|PT|  NAT GEO WILD ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://57.128.182.77:8080/0tv_logo/5019.png",|PT|  NAT GEO WILD ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156935.ts
+#EXTINF:-1 tvg-id="nosstudioshd.pt" tvg-name="|PT|  NOS STUDIOS ᵁᴴᴰ" group-title="|PT| ✪ PORTUGAL ᵁᴴᴰ/ᴴᴰ" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/nos.png",|PT|  NOS STUDIOS ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/156937.ts
+#EXTINF:-1 tvg-id="fueltv.pt" tvg-name="|PT| FUEL TV" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/FUELTV.png",|PT| FUEL TV
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/283069.ts
+#EXTINF:-1 tvg-id="2095190" tvg-name="|PT| DAZN 1 FHD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 1 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095190.ts
+#EXTINF:-1 tvg-id="2095189" tvg-name="|PT| DAZN 1 HD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 1 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095189.ts
+#EXTINF:-1 tvg-id="2095188" tvg-name="|PT| DAZN 1 SD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 1 SD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095188.ts
+#EXTINF:-1 tvg-id="2095193" tvg-name="|PT| DAZN 2 FHD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 2 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095193.ts
+#EXTINF:-1 tvg-id="2095192" tvg-name="|PT| DAZN 2 HD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 2 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095192.ts
+#EXTINF:-1 tvg-id="2095191" tvg-name="|PT| DAZN 2 SD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 2 SD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095191.ts
+#EXTINF:-1 tvg-id="2095196" tvg-name="|PT| DAZN 3 FHD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 3 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095196.ts
+#EXTINF:-1 tvg-id="2095195" tvg-name="|PT| DAZN 3 HD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 3 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095195.ts
+#EXTINF:-1 tvg-id="2095194" tvg-name="|PT| DAZN 3 SD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 3 SD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095194.ts
+#EXTINF:-1 tvg-id="2095199" tvg-name="|PT| DAZN 4 FHD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 4 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095199.ts
+#EXTINF:-1 tvg-id="2095198" tvg-name="|PT| DAZN 4 HD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 4 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095198.ts
+#EXTINF:-1 tvg-id="2095197" tvg-name="|PT| DAZN 4 SD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 4 SD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095197.ts
+#EXTINF:-1 tvg-id="2095202" tvg-name="|PT| DAZN 5 FHD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 5 FHD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095202.ts
+#EXTINF:-1 tvg-id="2095201" tvg-name="|PT| DAZN 5 HD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 5 HD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095201.ts
+#EXTINF:-1 tvg-id="2095200" tvg-name="|PT| DAZN 5 SD" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/SPAIN/DAZN.png",|PT| DAZN 5 SD
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/2095200.ts
+#EXTINF:-1 tvg-id="sportingtv.pt" tvg-name="|PT| SPORT TV +   ᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV +   ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9081.ts
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="|PT| SPORT TV  1 ᵁᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV  1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9079.ts
+#EXTINF:-1 tvg-id="sporttv1.pt" tvg-name="|PT| SPORT TV  1" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV  1
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9080.ts
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="|PT |SPORT TV  2 ᵁᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT |SPORT TV  2 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9077.ts
+#EXTINF:-1 tvg-id="sporttv2.pt" tvg-name="|PT| SPORT TV  2" group-title="|PT| ✪ ESPORTES" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/sporttv-2.png",|PT| SPORT TV  2
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9078.ts
+#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="|PT| SPORT TV  3 ᵁᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV  3 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9075.ts
+#EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="|PT| SPORT TV  3" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV  3
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9076.ts
+#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="|PT| SPORT TV  4" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV  4
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9074.ts
+#EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="|PT| SPORT TV 5" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT TV 5
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9072.ts
+#EXTINF:-1 tvg-id="225805" tvg-name="|PT| SPORT  TV 6 ᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTTV.png",|PT| SPORT  TV 6 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/225805.ts
+#EXTINF:-1 tvg-id="1270848" tvg-name="|PT| SPORT TV7" group-title="|PT| ✪ ESPORTES" tvg-logo="",|PT| SPORT TV7
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/1270848.ts
+#EXTINF:-1 tvg-id="459358" tvg-name="|PT| DAZN ELEVEN 1 ᵁᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%201.png",|PT| DAZN ELEVEN 1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/459358.ts
+#EXTINF:-1 tvg-id="403744" tvg-name="|PT| DAZN ELEVEN 1 ᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12401.jpg?ver=50787",|PT| DAZN ELEVEN 1 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/403744.ts
+#EXTINF:-1 tvg-id="elevensports1.pt" tvg-name="|PT| DAZN SPORTS 1" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORTS.png",|PT| DAZN SPORTS 1
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9129.ts
+#EXTINF:-1 tvg-id="459359" tvg-name="|PT|DAZN ELEVEN 2 ᵁᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%202.png",|PT|DAZN ELEVEN 2 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/459359.ts
+#EXTINF:-1 tvg-id="403745" tvg-name="|PT|DAZN ELEVEN 2 ᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12401.jpg?ver=50787",|PT|DAZN ELEVEN 2 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/403745.ts
+#EXTINF:-1 tvg-id="elevensports2.pt" tvg-name="|PT| DAZN  SPORTS 2" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORTS.png",|PT| DAZN  SPORTS 2
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9128.ts
+#EXTINF:-1 tvg-id="459363" tvg-name="|PT|DAZN ELEVEN 3 ᵁᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%203.png",|PT|DAZN ELEVEN 3 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/459363.ts
+#EXTINF:-1 tvg-id="403746" tvg-name="|PT|DAZN ELEVEN 3 ᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12401.jpg?ver=50787",|PT|DAZN ELEVEN 3 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/403746.ts
+#EXTINF:-1 tvg-id="elevensports3.pt" tvg-name="|PT| DAZN  SPORTS 3" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORTS.png",|PT| DAZN  SPORTS 3
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9127.ts
+#EXTINF:-1 tvg-id="459362" tvg-name="|PT|DAZN ELEVEN 4 ᵁᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%204.png",|PT|DAZN ELEVEN 4 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/459362.ts
+#EXTINF:-1 tvg-id="403747" tvg-name="|PT|DAZN ELEVEN 4 ᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12401.jpg?ver=50787",|PT|DAZN ELEVEN 4 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/403747.ts
+#EXTINF:-1 tvg-id="elevensports4.pt" tvg-name="|PT| DAZN  SPORTS 4" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORTS.png",|PT| DAZN  SPORTS 4
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9126.ts
+#EXTINF:-1 tvg-id="459361" tvg-name="|PT|DAZN ELEVEN 5 ᵁᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%205.png",|PT|DAZN ELEVEN 5 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/459361.ts
+#EXTINF:-1 tvg-id="403748" tvg-name="|PT|DAZN ELEVEN 5 ᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12401.jpg?ver=50787",|PT|DAZN ELEVEN 5 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/403748.ts
+#EXTINF:-1 tvg-id="elevensports5.pt" tvg-name="|PT| DAZN  SPORTS 5" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://57.128.182.77:8080/PORTUGAL/ELEVENSPORTS.png",|PT| DAZN  SPORTS 5
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9125.ts
+#EXTINF:-1 tvg-id="459360" tvg-name="|PT|DAZN ELEVEN 6 ᵁᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="https://logos.mypanel.one/logos/LogoEVDTV/Portugal/logos/DAZN%206.png",|PT|DAZN ELEVEN 6 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/459360.ts
+#EXTINF:-1 tvg-id="403749" tvg-name="|PT| DAZN ELEVEN 6 ᴴᴰ" group-title="|PT| ✪ DAZN SPORT" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/12401.jpg?ver=50787",|PT| DAZN ELEVEN 6 ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/403749.ts
+#EXTINF:-1 tvg-id="eurosport1.pt" tvg-name="|PT| EUROSPORT 1" group-title="|PT| ✪ ESPORTES" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-SPAIN/EUROSPORT.png",|PT| EUROSPORT 1
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9122.ts
+#EXTINF:-1 tvg-id="eurosport1.pt" tvg-name="|PT| EUROSPORT 1 ᵁᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/EUROSPORT1.png",|PT| EUROSPORT 1 ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9120.ts
+#EXTINF:-1 tvg-id="eurosport1.pt" tvg-name="|PT| EUROSPORT 1" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/EUROSPORT1.png",|PT| EUROSPORT 1
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9121.ts
+#EXTINF:-1 tvg-id="eurosport2.pt" tvg-name="|PT| EUROSPORT 2" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/EUROSPORT2.png",|PT| EUROSPORT 2
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9119.ts
+#EXTINF:-1 tvg-id="benficatv.pt" tvg-name="|PT| BENFICA TV ᵁᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/BENFICATV1HD.png",|PT| BENFICA TV ᵁᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/511025.ts
+#EXTINF:-1 tvg-id="benficatv1.pt" tvg-name="|PT| BENFICA TV ᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/BENFICATV1HD.png",|PT| BENFICA TV ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9147.ts
+#EXTINF:-1 tvg-id="sporttvplus.pt" tvg-name="|PT| REAL MADRID TV" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/REALMADRIDTV.png",|PT| REAL MADRID TV
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9094.ts
+#EXTINF:-1 tvg-id="sportingtv.pt" tvg-name="|PT| SPORTING TV ᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/SPORTINGTV.png",|PT| SPORTING TV ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9071.ts
+#EXTINF:-1 tvg-id="89875" tvg-name="|PT| CANAL 11" group-title="|PT| ✪ ESPORTES" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/cannal11.png",|PT| CANAL 11
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/89875.ts
+#EXTINF:-1 tvg-id="kombatsport.pt" tvg-name="|PT| KOMBAT SPORT" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/KOMBATSPORT.png",|PT| KOMBAT SPORT
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9110.ts
+#EXTINF:-1 tvg-id="motorvision.pt" tvg-name="|PT| MOTORVISION" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/MOTORVISION.png",|PT| MOTORVISION
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9106.ts
+#EXTINF:-1 tvg-id="motorvision.pt" tvg-name="|PT| MOTORS TV" group-title="|PT| ✪ ESPORTES" tvg-logo="http://logodmtv.ddns.net/new_logo/PICONS-BOUQUET-PORTUGAL/motorvision.png",|PT| MOTORS TV
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9107.ts
+#EXTINF:-1 tvg-id="sporttvnba.pt" tvg-name="|PT| NBA TV" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/0tv_logo/3515.png",|PT| NBA TV
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9099.ts
+#EXTINF:-1 tvg-id="toros.pt" tvg-name="|PT| TOROS TV" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/TOROS.png",|PT| TOROS TV
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9068.ts
+#EXTINF:-1 tvg-id="pfc.pt" tvg-name="|PT| PFC ᴴᴰ" group-title="|PT| ✪ ESPORTES" tvg-logo="http://57.128.182.77:8080/PORTUGAL/PFC.png",|PT| PFC ᴴᴰ
+http://epoptika.top:80/live/j1r3qfz115ffgp/a65vhnnaocc0o5/9096.ts
